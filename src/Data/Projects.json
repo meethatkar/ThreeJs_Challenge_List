@@ -1,0 +1,75 @@
+[
+  {
+    "title": "The Shader Museum",
+    "description": "A vertical gallery where scroll-driven Perlin noise and GSAP animations create a living, breathing visual experience that evolves with every section.",
+    "link": "https://shader-museum-coral.vercel.app/",
+    "img_src" : "./project_images/d30.png"
+  },
+  {
+    "title": "Liquid Landing",
+    "description": "A cinematic landing page featuring a Three.js shader blob that seamlessly reacts to scroll and UI elements using organic noise displacement.",
+    "link": "https://shader-1-deveb-co-effect-clone.vercel.app/",
+    "img_src" : "./project_images/d29.png"
+  },
+  {
+    "title": "Warped Reality",
+    "description": "Procedural noise blends with real textures, using vertex displacement and UV manipulation to create a surface that feels deeply organic and alive.",
+    "link": "https://d-28-shader-texture-noise.vercel.app/",
+    "img_src" : "./project_images/d28.png"
+  },
+  {
+    "title": "Living Core",
+    "description": "Periodic Perlin noise drives a pulsing, sci-fi mesh where data flows from vertex to fragment shaders to shift dynamics in 3D space.",
+    "link": "https://d-26-noise-blob.vercel.app/",
+    "img_src" : "./project_images/d26.png"
+  },
+  {
+    "title": "Chroma Input",
+    "description": "Real-time user interaction via uniforms, where mouse coordinates bridge JavaScript and GLSL to instantly paint and control the shader's color logic.",
+    "link": "https://d-21-shader-cube-color.vercel.app/",
+    "img_src": "/project_images/d21.png"
+  },
+  {
+    "title": "Sonic Sphere",
+    "description": "An audio-reactive Icosahedron that pulses, glows, and emits physics-based particles in perfect sync with real-time bass frequencies and bloom effects.",
+    "link": "https://d-19-audio-sphere.vercel.app/",
+    "img_src": "/project_images/d19.png"
+  },
+  {
+    "title": "Audio Cosmos",
+    "description": "A music-driven particle universe where frequency data reshapes 3D text and motion, creating a living equalizer in digital space.",
+    "link": "https://d-15-audio-particles.vercel.app/",
+    "img_src": "/project_images/d15.png"
+  },
+  {
+    "title": "State Control",
+    "description": "A state-based interactive scene allowing users to seamlessly switch visual modes between cinematic rain, futuristic rings, and object rotation logic.",
+    "link": "https://d-12-text-particles.vercel.app/",
+    "img_src": "/project_images/d14.png"
+  },
+  {
+    "title": "Raycast Focus",
+    "description": "Advanced raycasting logic that precisely bridges 2D mouse movements with 3D space to trigger dynamic hover effects and object interaction.",
+    "link": "https://d8-raycaster.vercel.app/",
+    "img_src": "/project_images/d8.png"
+  },
+  {
+    "title": "Crystal Glass",
+    "description": "A cinematic study of realism using HDRI lighting, transmission, and IOR refraction to create premium, layered glass aesthetics with depth.",
+    "link": "https://d7-texture-reflection.vercel.app/",
+    "img_src": "/project_images/d7.png"
+  },
+  {
+    "title": "Hyper Realism",
+    "description": "A minimalist product render exploring roughness, metalness, and high-quality textures to achieve photorealistic material depth and studio-style lighting.",
+    "link": "https://d5-texture-threejs.vercel.app/",
+    "img_src": "/project_images/d5.png"
+  }
+]
+
+
+
+
+
+
+

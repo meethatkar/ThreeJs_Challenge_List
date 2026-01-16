@@ -1,0 +1,55 @@
+@import "tailwindcss";
+*{
+    margin: 0;
+    box-sizing: border-box;
+}
+html.lenis, body.lenis{
+  height: 100%;
+  width: 100%;
+  color: white;
+}
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+.lenis.lenis-smooth [data-lenis-prevent] {
+  overscroll-behavior: contain;
+}
+.lenis.lenis-stopped {
+  overflow: hidden;
+}
+.lenis.lenis-scrolling iframe {
+  pointer-events: none;
+}
+#view-prj::before{
+  content: "";
+  height: 100%;
+  width: 100%;
+  top: 100%;
+  left: 0;
+  background-color: rgb(255, 255, 255);
+  position: absolute;
+  transition: all 0.3s ease-in-out;
+  z-index: -1;
+  border-radius: 50%;
+}
+#view-prj:hover::before{
+  top: 0;
+  border-radius: 0;
+}
+
+
+.loader {
+  display: inline-block;
+  transform: rotate(-15deg);
+  animation: rotate 3s ease-in-out infinite;
+  color: white;
+}
+
+@keyframes rotate {
+  0% {
+    transform: rotate(-15deg);
+  }
+  100% {
+    transform: rotate(345deg);
+  }
+}
